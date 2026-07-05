@@ -348,6 +348,6 @@ print(f"Predicted Weekly Sales: {prediction[0]:,.0f}")
 
 ---
 
-## Authors
+## Author
 
 **Aditya Shukla**
